@@ -1,0 +1,23 @@
+{
+  "name": "openapi",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "har": "node scripts/har-extract.js",
+    "build": "node scripts/merge.js",
+    "start": "node server.js",
+    "dev": "node scripts/merge.js && node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.20.0",
+  "dependencies": {
+    "@fastify/swagger": "^9.6.1",
+    "@fastify/swagger-ui": "^5.2.4",
+    "fastify": "^5.7.1",
+    "glob": "^13.0.0",
+    "js-yaml": "^4.1.1"
+  }
+}

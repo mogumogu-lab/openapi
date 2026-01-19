@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# HAR files (may contain sensitive data)
+har/*.har
+
+# Generated output
+dist/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Personal notes (optional - remove if you want to track)
+# notes/*.md

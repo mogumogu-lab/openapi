@@ -1,0 +1,20 @@
+openapi: 3.0.3
+info:
+  title: Sample API
+  description: OpenAPI 스펙 분리 관리 예제
+  version: 1.0.0
+  contact:
+    name: API Support
+    email: support@example.com
+
+servers:
+  - url: http://localhost:8080
+    description: Development server
+  - url: https://api.example.com
+    description: Production server
+
+tags:
+  - name: users
+    description: 사용자 관련 API
+  - name: products
+    description: 상품 관련 API

@@ -1,0 +1,136 @@
+# 공통 스키마 정의
+User:
+  type: object
+  properties:
+    id:
+      type: string
+      description: 사용자 고유 ID
+    email:
+      type: string
+      format: email
+      description: 이메일 주소
+    name:
+      type: string
+      description: 사용자 이름
+    createdAt:
+      type: string
+      format: date-time
+      description: 생성 일시
+  required:
+    - id
+    - email
+    - name
+
+CreateUserRequest:
+  type: object
+  properties:
+    email:
+      type: string
+      format: email
+      description: 이메일 주소
+    name:
+      type: string
+      description: 사용자 이름
+    password:
+      type: string
+      format: password
+      description: 비밀번호
+  required:
+    - email
+    - name
+    - password
+
+UpdateUserRequest:
+  type: object
+  properties:
+    email:
+      type: string
+      format: email
+      description: 이메일 주소
+    name:
+      type: string
+      description: 사용자 이름
+
+Product:
+  type: object
+  properties:
+    id:
+      type: string
+      description: 상품 고유 ID
+    name:
+      type: string
+      description: 상품명
+    description:
+      type: string
+      description: 상품 설명
+    price:
+      type: number
+      description: 가격
+    category:
+      type: string
+      description: 카테고리
+    stock:
+      type: integer
+      description: 재고 수량
+    createdAt:
+      type: string
+      format: date-time
+      description: 등록 일시
+  required:
+    - id
+    - name
+    - price
+
+CreateProductRequest:
+  type: object
+  properties:
+    name:
+      type: string
+      description: 상품명
+    description:
+      type: string
+      description: 상품 설명
+    price:
+      type: number
+      description: 가격
+    category:
+      type: string
+      description: 카테고리
+    stock:
+      type: integer
+      description: 재고 수량
+  required:
+    - name
+    - price
+
+UpdateProductRequest:
+  type: object
+  properties:
+    name:
+      type: string
+      description: 상품명
+    description:
+      type: string
+      description: 상품 설명
+    price:
+      type: number
+      description: 가격
+    category:
+      type: string
+      description: 카테고리
+    stock:
+      type: integer
+      description: 재고 수량
+
+Error:
+  type: object
+  properties:
+    code:
+      type: string
+      description: 에러 코드
+    message:
+      type: string
+      description: 에러 메시지
+  required:
+    - code
+    - message
